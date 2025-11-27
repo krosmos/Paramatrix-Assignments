@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GoT Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card" role="application">
+    <header>
+      <div>
+        <h1 id="quizTitle">Mini Quiz — Game of Thrones Edition</h1>
+        <div class="muted" id="qCount">Question <span id="current">1</span> / <span id="total">3</span></div>
+      </div>
+      <div class="muted">Score: <strong id="score">0</strong></div>
+    </header>
+
+    <div class="progress"><i id="progressBar"></i></div>
+
+    <main>
+      <p class="question" id="questionText">Loading question…</p>
+      <form id="quizForm">
+        <fieldset class="options" id="options">
+          <!-- options rendered here -->
+        </fieldset>
+      </form>
+
+      <div class="note" id="feedback"></div>
+
+      <div class="controls">
+        <button id="nextBtn" class="btn" disabled>Submit Answer</button>
+        <button id="restartBtn" class="btn btn-ghost">Restart</button>
+      </div>
+
+      <div class="result" id="resultBox" role="status">
+        <div class="big" id="resultScore">You scored 0 / 0</div>
+        <p class="muted" id="resultPercent">0%</p>
+      </div>
+    </main>
+
+    <footer>&copy;2025 Krosmos</footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

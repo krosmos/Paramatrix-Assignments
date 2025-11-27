@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Varun Majumdar — Portfolio</title>
+  <!-- Replace fonts with ones you like -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="brand">
+        <div style="margin-left: 30px">
+          <h1 style="font-size:19px;">Varun Majumdar</h1>
+          <div class="muted" style="font-size:12px">Frontend Developer • Designer</div>
+        </div>
+      </div>
+      <nav style="margin-right: 40px;">
+        <button class="menu-btn" id="menuBtn">☰</button>
+        <ul id="navList">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="container">
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-left">
+          <p class="muted">Hello — I'm</p>
+          <h2>Varun Majumdar</h2>
+          <p class="muted">I build clean, accessible web experiences. I love solving UI problems and turning ideas into polished products.</p>
+
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#projects">See Projects</a>
+            <a class="btn btn-ghost" href="#contact">Contact Me</a>
+          </div>
+
+          <div style="margin-top:18px" class="stack">
+            <div class="section-title"><h3>Quick stats</h3></div>
+            <div style="display:flex;gap:12px;margin-top:8px;flex-wrap:wrap">
+              <div style="background:var(--glass);padding:12px;border-radius:12px;min-width:120px">2+ years experience</div>
+              <div style="background:var(--glass);padding:12px;border-radius:12px;min-width:120px">5+ projects</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <div class="profile-pic"><img src="./assets/IMG-20230622-WA0000-EDIT.jpg" alt=""></div>
+          <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-weight:700">Frontend Developer</div>
+              <div class="muted" style="font-size:13px">Mumbai • Open to remote</div>
+            </div>
+            <div style="text-align:right">
+              <div style="font-weight:800;font-size:18px">Contact</div>
+              <div class="muted" style="font-size:13px">varun140704@gmail.com</div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="about">
+        <div class="section-title"><h3>About Me</h3></div>
+        <p class="muted" style="margin-top:12px">I'm a developer focused on front-end development using modern tools,
+          having a passion for backend development wanting to create scalable,
+          user-friendly applications. Skilled in Python, React, and JavaScript,
+          with a basic understanding of MongoDB. Completed academic projects and regularly
+          practice coding problems to strengthen logical thinking and programming skills.
+        </p>
+      </section>
+
+      <section id="skills">
+        <div class="section-title"><h3>Skills</h3><p>Technologies & tools</p></div>
+        <div class="skills">
+          <div class="skill">HTML/CSS</div>
+          <div class="skill">JavaScript</div>
+          <div class="skill">TypeScript</div>
+          <div class="skill">Figma</div>
+          <div class="skill">React</div>
+          <div class="skill">Node</div>
+          <div class="skill">MongoDB</div>
+          <div class="skill">SQL</div>
+          <div class="skill">Python</div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="section-title"><h3>Projects</h3><p>Some highlights</p></div>
+        <div class="projects-grid">
+          <!-- Repeat or replace project cards -->
+          <article class="project">
+            <h4>DonkeyType</h4>
+            <img src="assets/typing.png" height="180px" alt="">
+            <p class="muted">An imitation of MonkeyType with Custom text</p>
+            <div class="tags"><span class="tag">HTML/CSS</span><span class="tag">JavaScript</span><span class="tag">DOM</span></div>
+          </article>
+
+          <article class="project">
+            <a href="https://task-sheduler.netlify.app/" target="_blank" style="text-decoration: none; color: #eee;">
+              <h4>Task Manager</h4>
+              <img src="assets/todoSS.png" height="180px" alt="">
+              <p class="muted">Organise Your Daily Tasks</p>
+              <div class="tags"><span class="tag">HTML/CSS</span><span class="tag">JavaScript</span><span class="tag">Design</span></div>
+            </a>
+          </article>
+
+          <article class="project">
+            <a href="https://search-ur-movie.netlify.app/" target="_blank" style="text-decoration: none; color: #eee;">
+              <h4>Movie Search App</h4>
+              <img src="assets/movieSS.png" height="180px" alt="">
+              <p class="muted">Search and Review what you want to watch</p>
+              <div class="tags"><span class="tag">JavaScript</span><span class="tag">Handling APIs</span></div>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="section-title"><h3>Contact</h3><p>Get in touch</p></div>
+        <div class="contact-grid" style="margin-top:12px">
+          <form id="contactForm" novalidate>
+            <label for="name">Name</label>
+            <input id="name" name="name" required placeholder="Your full name">
+
+            <label for="email" style="margin-top:12px">Email</label>
+            <input id="email" name="email" type="email" required placeholder="you@domain.com">
+
+            <label for="message" style="margin-top:12px">Message</label>
+            <textarea id="message" name="message" rows="6" required placeholder="Hi — I'd like to..."></textarea>
+
+            <div id="formError" class="error" style="display:none"></div>
+
+            <div style="margin-top:12px;display:flex;gap:8px;justify-content:flex-end">
+              <button type="submit" class="btn btn-primary">Send</button>
+              <button type="button" id="resetBtn" class="btn btn-ghost">Reset</button>
+            </div>
+          </form>
+
+          <aside style="background:var(--card);padding:18px;border-radius:12px">
+            <h4 style="margin-top:0">Contact Info</h4>
+            <p style="margin-top:12px">Email: <strong>varun140704@gmail.com</strong></p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/in/varun-majumdar-b70031316/" target="_blank" class="muted">Linkedin</a></p>
+            <p>GitHub: <a href="https://github.com/krosmos" target="_blank" class="muted">GitHub</a></p>
+          </aside>
+        </div>
+      </section>
+
+      <footer>
+        © <span id="year"></span> Krosmos
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
