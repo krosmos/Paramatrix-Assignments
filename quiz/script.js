@@ -1,7 +1,3 @@
-// ------------------
-// Editable questions array
-// Replace these questions with your own set. Keep the same structure.
-// ------------------
 const QUESTIONS = [
   {
     q: "Who sits on the Iron Throne at the end of the series?",
@@ -87,7 +83,7 @@ function renderQuestion() {
 
   // update counters
   currentEl.textContent = current + 1;
-  scoreEl.textContent = score;
+  scoreEl.textContent = score; //since not submitted, old score will be assigned, updates on next render
   updateProgress();
 }
 
